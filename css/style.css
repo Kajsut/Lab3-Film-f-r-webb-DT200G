@@ -80,3 +80,33 @@ main p {
     max-width: 50ch;
 }
 
+.backgroundcolor-lighter {
+    background-color: var(--cards);
+}
+
+/*Header utseende*/
+header {
+    display: flex;
+    justify-content: space-around;
+    padding: 2rem;
+    color:#49372F;
+}
+
+ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--cards);
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.backgroundcolor-lighter a{
+    color: var(--text);
+}
