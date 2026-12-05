@@ -13,3 +13,15 @@ main, main * {
 main {
     text-align: center;
 }
+
+section {
+    padding: 2rem;
+}
+
+h1 {
+    padding: 2rem;
+}
+
+footer {
+    color: var(--text);
+}

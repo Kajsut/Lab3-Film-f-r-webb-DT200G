@@ -112,3 +112,8 @@ a:hover {
 .backgroundcolor-lighter a{
     color: var(--text);
 }
+
+footer {
+    text-align: center;
+    padding: 1rem;
+}
