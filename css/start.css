@@ -24,3 +24,11 @@ h1 {
 footer {
     color: var(--text);
 }
+
+footer, header {
+    background-color: var(--cards);
+}
+
+a {
+    color: var(--text);
+}

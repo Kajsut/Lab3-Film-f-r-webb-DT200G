@@ -81,10 +81,6 @@ main p {
     text-align: left;
 }
 
-.backgroundcolor-lighter {
-    background-color: var(--cards);
-}
-
 /*Header utseende*/
 header {
     display: flex;
@@ -106,10 +102,6 @@ a {
 
 a:hover {
     text-decoration: underline;
-}
-
-.backgroundcolor-lighter a{
-    color: var(--text);
 }
 
 footer {
