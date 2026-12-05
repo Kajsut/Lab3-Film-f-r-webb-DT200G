@@ -11,6 +11,8 @@
     box-sizing: border-box;
 }
 
+
+/*Ändrar posistion och bakgrund för all text på Videobakgrund-sidan*/
 .background-video {
     position: fixed;
     right: 0;
@@ -52,7 +54,6 @@
     color: var(--cards);
     padding: 20px;
     width: fit-content;
-    max-width: 50ch;
     margin: 0 auto;
 }
 
@@ -65,3 +66,17 @@
     width: 100%;
     padding: 20px;
 }
+
+/*Ändrar stolek och utseende på text*/
+main h2 {
+    padding-bottom: 1rem;
+    font-size: 1.7rem;
+}
+
+main p {
+    padding-bottom: 1rem;
+    line-height: 1.6;
+    font-size: 1.1rem;
+    max-width: 50ch;
+}
+
