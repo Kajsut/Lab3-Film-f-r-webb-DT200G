@@ -5,3 +5,7 @@
     --border: #98715D;
 }
 
+main {
+    background-color: var(--background);
+    color: var(--text);
+}
