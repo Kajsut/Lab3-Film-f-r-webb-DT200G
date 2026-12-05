@@ -4,6 +4,22 @@
     --text: #49372F;
 }
 
+/*Regler som inte påverkar html-filen videobakgrund.html*/
+
+/*Footer och header*/
+a {
+    color: var(--text);
+}
+
+footer, header {
+    background-color: var(--cards);
+}
+
+footer {
+    color: var(--text);
+}
+
+/*Main*/
 main, main * {
     background-color: var(--background);
     color: var(--text);
@@ -21,14 +37,3 @@ h1 {
     padding: 2rem;
 }
 
-footer {
-    color: var(--text);
-}
-
-footer, header {
-    background-color: var(--cards);
-}
-
-a {
-    color: var(--text);
-}
