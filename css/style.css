@@ -78,6 +78,8 @@ main p {
     line-height: 1.6;
     font-size: 1.1rem;
     max-width: 50ch;
+    margin: 0 auto;
+    text-align: left;
 }
 
 .backgroundcolor-lighter {
